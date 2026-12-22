@@ -34,12 +34,14 @@ Make sure you have [Rust](https://www.rust-lang.org/) installed on your system.
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/remipn.git
+git clone https://github.com/rhslack/remipn.git
 cd remipn
 
 # Build and install
 cargo install --path .
 ```
+
+Cargo normally installs `remipn` in `~/.cargo/bin`. If your shell cannot find `remipn`, add that directory to your `PATH`.
 
 ## Usage
 
